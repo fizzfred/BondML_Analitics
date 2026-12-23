@@ -1,0 +1,10 @@
+{
+  "name": "bondml-analytics",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/test_browser.mjs tests/test_api.mjs",
+    "test:js": "node --test tests/test_browser.mjs",
+    "test:api": "node --test tests/test_api.mjs"
+  }
+}

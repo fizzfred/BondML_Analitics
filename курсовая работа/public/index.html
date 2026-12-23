@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BondML Analytics — оценка доходности корпоративных облигаций</title>
+  <meta name="description" content="Курсовой проект: машинное обучение для моделирования доходности корпоративных облигаций Московской биржи">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1424'/%3E%3Cpath d='M7 22l6-7 5 4 7-10' stroke='%232dd4bf' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#evaluate">Перейти к оценке облигации</a>
+
+  <header class="topbar" id="top">
+    <div class="wrap topbar__inner">
+      <a class="brand" href="#home" aria-label="BondML Analytics — на главную">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8"/><path d="M7 22l6-7 5 4 7-10"/></svg>
+        <span>BondML<b>Analytics</b></span>
+      </a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav" aria-label="Разделы">
+        <a href="#home">Главная</a>
+        <a href="#evaluate">Оценка облигации</a>
+        <a href="#analytics">Аналитика ML</a>
+        <a href="#research">Исследование</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="banner" id="banner" hidden role="alert"></div>
+
+  <main>
+    <!-- 1. Главная -->
+    <section class="hero" id="home">
+      <div class="wrap hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow">Курсовой ML-проект · Московская биржа</p>
+          <h1>BondML Analytics</h1>
+          <p class="lead">Интеллектуальная оценка доходности корпоративных облигаций</p>
+          <p class="hero__desc">
+            Модель Random Forest обучена на реальной истории торгов MOEX и ключевой ставке Банка России.
+            По сроку до погашения, купону, ключевой ставке и обороту она оценивает доходность к погашению (YTM),
+            которую рынок обычно требует от похожих облигаций, и сравнивает её с фактической.
+          </p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#evaluate">Оценить облигацию</a>
+            <a class="btn btn--ghost" href="#analytics">Результаты модели</a>
+          </div>
+        </div>
+        <ol class="steps" aria-label="Как это работает">
+          <li><span>1</span><div><b>Данные</b><p>MOEX ISS: месячные срезы торгов, ЦБ РФ: ключевая ставка на дату сделки.</p></div></li>
+          <li><span>2</span><div><b>Обучение</b><p>Google Colab на CPU: Linear Regression и Random Forest из 20 деревьев.</p></div></li>
+          <li><span>3</span><div><b>Экспорт</b><p>Деревья сохранены в model.json, прогноз считается прямо в браузере.</p></div></li>
+          <li><span>4</span><div><b>Сравнение</b><p>Разница рыночной и модельной YTM в процентных пунктах.</p></div></li>
+        </ol>
+      </div>
+
+      <div class="wrap stats" aria-live="polite">
+        <article class="stat">
+          <p class="stat__label">Облигаций в выборке</p>
+          <p class="stat__value" data-bind="total_bonds"><span class="skeleton"></span></p>
+          <p class="stat__note" data-bind="period">&nbsp;</p>
+        </article>
+        <article class="stat">
+          <p class="stat__label">Наблюдений</p>
+          <p class="stat__value" data-bind="rows"><span class="skeleton"></span></p>
+          <p class="stat__note" data-bind="split">&nbsp;</p>
+        </article>
+        <article class="stat">
+          <p class="stat__label">Модели</p>
+          <p class="stat__value">2</p>
+          <p class="stat__note">Linear Regression · Random Forest</p>
+        </article>
+        <article class="stat stat--accent">
+          <p class="stat__label">MAE Random Forest на тесте</p>
+          <p class="stat__value" data-bind="rf_mae"><span class="skeleton"></span></p>
+          <p class="stat__note" data-bind="rf_vs_lr">&nbsp;</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 2. Оценка облигации -->
+    <section class="section" id="evaluate">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow">Раздел 2</p>
+          <h2>Оценка облигации</h2>
+          <p>Выберите выпуск из выборки. Прогноз рассчитывается в браузере по экспортированным деревьям Random Forest, без сервера и внешних API.</p>
+        </header>
+
+        <div class="eval">
+          <form class="panel eval__form" id="evalForm" novalidate>
+            <label class="field">
+              <span class="field__label">Корпоративная облигация</span>
+              <input class="input" id="bondSearch" type="search" placeholder="Поиск по названию или ISIN" autocomplete="off" disabled>
+              <select class="input" id="bondSelect" disabled aria-describedby="bondCount">
+                <option>Загрузка списка…</option>
+              </select>
+              <span class="field__hint" id="bondCount"></span>
+            </label>
+
+            <dl class="facts" id="bondFacts">
+              <div><dt>Наименование (MOEX)</dt><dd data-f="name">—</dd></div>
+              <div><dt>ISIN</dt><dd data-f="isin" class="mono">—</dd></div>
+              <div><dt>Дата погашения</dt><dd data-f="maturity">—</dd></div>
+              <div><dt>Срок до погашения</dt><dd data-f="ytm_years">—</dd></div>
+              <div><dt>Купонная ставка</dt><dd data-f="coupon">—</dd></div>
+              <div><dt>Ключевая ставка ЦБ</dt><dd data-f="key_rate">—</dd></div>
+              <div><dt>Оборот за прошлый месяц</dt><dd data-f="turnover">—</dd></div>
+              <div><dt>Кредитный рейтинг</dt><dd data-f="rating" class="muted" title="Исторические рейтинги на дату наблюдения не собирались; текущий рейтинг использовать нельзя — это была бы утечка из будущего">нет данных</dd></div>
+              <div><dt>Отрасль эмитента</dt><dd data-f="sector" class="muted" title="Проверенный справочник отраслей не подключался">нет данных</dd></div>
+              <div><dt>Дата котировки</dt><dd data-f="asof">—</dd></div>
+              <div class="facts__wide"><dt>Рыночная доходность к погашению</dt><dd data-f="market">—</dd></div>
+            </dl>
+            <p class="field__hint">Котировка — последняя сделка месяца на Московской бирже.</p>
+
+            <button class="btn btn--primary btn--block" id="evalBtn" type="submit" disabled>Рассчитать доходность</button>
+          </form>
+
+          <div class="panel eval__result" id="evalResult" aria-live="polite">
+            <div class="empty" id="resultEmpty">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 36l10-12 8 6 14-18"/><circle cx="40" cy="12" r="3"/></svg>
+              <p>Выберите облигацию и нажмите «Рассчитать доходность».</p>
+            </div>
+            <div class="result" id="resultBody" hidden>
+              <div class="kpis">
+                <div class="kpi kpi--model"><p>Оценка модели</p><strong data-r="model">—</strong><small>% годовых</small></div>
+                <div class="kpi kpi--market"><p>Рыночная YTM</p><strong data-r="market">—</strong><small>% годовых</small></div>
+                <div class="kpi" data-r="gapBox"><p>Разница (рынок − модель)</p><strong data-r="gap">—</strong><small data-r="gapNote">&nbsp;</small></div>
+              </div>
+              <div class="chart chart--short"><canvas id="predChart" aria-label="Рыночная и модельная доходность"></canvas></div>
+              <div class="verdict" data-r="verdict"></div>
+              <p class="tech" data-r="tech"></p>
+              <p class="disclaimer">Это учебная модельная оценка, а не инвестиционная рекомендация. Модель оценивает доходность, типичную для облигаций с такими признаками; она не вычисляет «истинную» справедливую стоимость и не прогнозирует изменение цены.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel__head">
+            <div>
+              <h3>Все облигации выборки: рынок против модели</h3>
+              <p class="muted">Точки выше диагонали — рыночная доходность выше модельной. Срез: <span data-bind="as_of_month">—</span></p>
+            </div>
+            <label class="toggle"><input type="checkbox" id="scatterAll"> показать выпуски с YTM выше 30%</label>
+          </div>
+          <div class="chart chart--tall"><canvas id="scatterChart" aria-label="Диаграмма рассеяния рыночной и модельной доходности"></canvas></div>
+          <p class="muted small" id="scatterNote"></p>
+        </div>
+
+        <div class="panel">
+          <div class="panel__head">
+            <div>
+              <h3>Сравнение облигаций</h3>
+              <p class="muted">Выберите до 6 выпусков, чтобы сравнить рыночную и модельную доходность.</p>
+            </div>
+            <div class="chips__actions">
+              <button class="btn btn--small btn--ghost" type="button" id="compareTop">Наибольшие отклонения</button>
+              <button class="btn btn--small btn--ghost" type="button" id="compareClear">Очистить</button>
+            </div>
+          </div>
+          <div class="compare__bar">
+            <select class="input input--inline" id="compareAdd" aria-label="Добавить облигацию к сравнению" disabled><option value="">+ Добавить выпуск…</option></select>
+            <div class="chips" id="compareChips" role="group" aria-label="Выбранные облигации"></div>
+          </div>
+          <div class="chart"><canvas id="compareChart" aria-label="Сравнение облигаций"></canvas></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Аналитика ML -->
+    <section class="section section--alt" id="analytics">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow">Раздел 3</p>
+          <h2>Аналитика машинного обучения</h2>
+          <p>Метрики загружены из <code>metrics.json</code>, рассчитаны в Colab на временной тестовой выборке:
+            обучение — <span data-bind="train_period">—</span>, тест — <span data-bind="test_period">—</span>.</p>
+        </header>
+
+        <div class="grid2">
+          <div class="panel">
+            <h3>Метрики моделей</h3>
+            <div class="table-wrap">
+              <table class="table" id="metricsTable">
+                <thead><tr><th>Модель</th><th>MAE, п.п.</th><th>RMSE, п.п.</th><th>R²</th></tr></thead>
+                <tbody><tr><td colspan="4" class="muted">Загрузка…</td></tr></tbody>
+              </table>
+            </div>
+            <p class="muted small" data-bind="metrics_note"></p>
+            <div class="chart"><canvas id="metricsChart" aria-label="Сравнение MAE и RMSE"></canvas></div>
+          </div>
+          <div class="panel">
+            <h3>Важность признаков</h3>
+            <p class="muted small">Насколько каждый признак уменьшал разброс в узлах деревьев. Это мера полезности для модели, а не причинное влияние.</p>
+            <div class="chart"><canvas id="importanceChart" aria-label="Важность признаков"></canvas></div>
+            <h3 class="mt">Ошибки по тестовым месяцам</h3>
+            <div class="chart"><canvas id="errorsChart" aria-label="Ошибки модели по месяцам"></canvas></div>
+          </div>
+        </div>
+
+        <h3 class="subhead">Графики Matplotlib из Colab</h3>
+        <div class="gallery">
+          <figure><a href="charts/01_actual_vs_predicted.png" target="_blank" rel="noopener"><img src="charts/01_actual_vs_predicted.png" alt="Фактическая и предсказанная YTM на тестовой выборке" loading="lazy"></a>
+            <figcaption>Фактическая и предсказанная YTM (тест). Пунктир — идеальный прогноз.</figcaption></figure>
+          <figure><a href="charts/02_residuals.png" target="_blank" rel="noopener"><img src="charts/02_residuals.png" alt="Остатки модели" loading="lazy"></a>
+            <figcaption>Остатки: факт − прогноз в зависимости от прогноза.</figcaption></figure>
+          <figure><a href="charts/05_residual_histogram.png" target="_blank" rel="noopener"><img src="charts/05_residual_histogram.png" alt="Распределение ошибок" loading="lazy"></a>
+            <figcaption>Распределение ошибок: большинство около нуля, длинный правый хвост.</figcaption></figure>
+          <figure><a href="charts/03_models_mae.png" target="_blank" rel="noopener"><img src="charts/03_models_mae.png" alt="Сравнение MAE моделей" loading="lazy"></a>
+            <figcaption>MAE двух моделей на временной тестовой выборке.</figcaption></figure>
+          <figure><a href="charts/04_feature_importance.png" target="_blank" rel="noopener"><img src="charts/04_feature_importance.png" alt="Важность признаков Random Forest" loading="lazy"></a>
+            <figcaption>Важность признаков Random Forest.</figcaption></figure>
+        </div>
+
+        <div class="panel explain">
+          <h3>Как работает Random Forest</h3>
+          <div class="explain__grid">
+            <p><b>Дерево решений</b> задаёт вопросы вида «купон ≤ 19,98%?» (именно с этого разбиения начинаются 18 из 20 деревьев нашей модели) и по ответам приводит облигацию в лист, где записана средняя YTM похожих облигаций из обучающей выборки.</p>
+            <p><b>Лес</b> — 20 деревьев, обученных на случайных подвыборках. Итоговая оценка — среднее их ответов, это снижает переобучение одного дерева.</p>
+            <p><b>Ограничения размера</b>: глубина не больше 5 и не менее 10 наблюдений в листе. Модель занимает около 45 КБ и мгновенно считается в браузере.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Исследование -->
+    <section class="section" id="research">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow">Раздел 4</p>
+          <h2>Исследование</h2>
+          <p>Тема: «Применение методов машинного обучения для моделирования доходности корпоративных облигаций».</p>
+        </header>
+
+        <div class="research">
+          <article class="panel">
+            <h3>Цель и задачи</h3>
+            <p>Цель — проверить, насколько небольшая ML-модель объясняет доходность к погашению корпоративных облигаций по публичным признакам, и встроить её в веб-интерфейс.</p>
+            <ul>
+              <li>собрать реальный датасет MOEX и ЦБ РФ без утечки данных из будущего;</li>
+              <li>обучить базовую линейную модель и Random Forest;</li>
+              <li>сравнить модели по MAE, RMSE и R² на хронологическом тесте;</li>
+              <li>экспортировать лес в JSON и выполнять прогноз в браузере;</li>
+              <li>показать отклонения рыночной доходности от модельной.</li>
+            </ul>
+          </article>
+          <article class="panel">
+            <h3>Источники данных</h3>
+            <ul>
+              <li><b>MOEX ISS</b> — история торгов корпоративными облигациями в режиме TQCB: доходность <code>YIELDCLOSE</code>, оборот, купон, дата погашения.</li>
+              <li><b>Банк России</b> — история ключевой ставки, присоединяется по последней уже действующей дате.</li>
+            </ul>
+            <p class="muted small">Период: <span data-bind="period_full">—</span>. Источник YTM: <span data-bind="yield_source">—</span>.</p>
+          </article>
+          <article class="panel">
+            <h3>Признаки</h3>
+            <table class="table table--compact">
+              <tbody>
+                <tr><td>Срок до погашения</td><td>годы от даты наблюдения до погашения</td></tr>
+                <tr><td>Купонная ставка</td><td>% годовых; отобраны выпуски с постоянным купоном</td></tr>
+                <tr><td>Ключевая ставка</td><td>% годовых на дату сделки</td></tr>
+                <tr><td>Оборот прошлого месяца</td><td>ln(оборот, ₽) — прокси ликвидности без подглядывания</td></tr>
+              </tbody>
+            </table>
+            <p class="muted small">Цена не используется: YTM из неё вычисляется напрямую. Рейтинг и отрасль исключены — нет проверенных исторических данных.</p>
+          </article>
+          <article class="panel">
+            <h3>Методология</h3>
+            <ul>
+              <li>месячные срезы: последняя сделка выпуска в месяце;</li>
+              <li>разделение по времени 80/20: <span data-bind="train_rows">—</span> строк обучения и <span data-bind="test_rows">—</span> теста;</li>
+              <li>пропуски оборота заполняются медианой обучающей выборки;</li>
+              <li>Linear Regression — базовая модель, Random Forest — основная (20 деревьев, глубина 5);</li>
+              <li>проверка экспорта: расхождение sklearn и JSON <span data-bind="parity">—</span>.</li>
+            </ul>
+          </article>
+          <article class="panel">
+            <h3>Ограничения</h3>
+            <ul>
+              <li>в выборке только выпуски, обращающиеся сейчас (смещение выживших);</li>
+              <li>фильтр постоянного купона и отсутствия оферт эвристический;</li>
+              <li>нет кредитного рейтинга и отрасли — главный пропущенный фактор риска;</li>
+              <li>несколько выпусков с аномально высокой доходностью дают большие ошибки;</li>
+              <li>модель описывает связи в данных, а не причины, и не прогнозирует будущую доходность.</li>
+            </ul>
+          </article>
+          <article class="panel panel--accent">
+            <h3>Основные выводы</h3>
+            <ul id="conclusions"><li class="muted">Загрузка результатов…</li></ul>
+          </article>
+        </div>
+
+        <div class="downloads panel">
+          <div>
+            <h3>Отчёт проекта</h3>
+            <p class="muted">Полный исследовательский отчёт с таблицами и графиками.</p>
+          </div>
+          <div class="downloads__btns">
+            <a class="btn btn--primary" href="docs/report.html" target="_blank" rel="noopener">Открыть отчёт</a>
+            <a class="btn btn--ghost" href="docs/report.md" download>Скачать .md</a>
+            <a class="btn btn--ghost" href="data/metrics.json" download>metrics.json</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <p><b>BondML Analytics</b> · курсовой проект по машинному обучению</p>
+      <p class="muted small">Данные: MOEX ISS, Банк России. Учебная модель, не инвестиционная рекомендация. <span id="dataSource"></span></p>
+    </div>
+  </footer>
+</body>
+</html>

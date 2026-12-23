@@ -1,0 +1,182 @@
+[
+  {
+    "features": {
+      "years_to_maturity": 1.8754277891854894,
+      "coupon_percent": 8.2,
+      "key_rate": 14.0,
+      "log_prev_month_value": 10.376682957641632
+    },
+    "expected_sklearn_percent": 13.726932490279955
+  },
+  {
+    "features": {
+      "years_to_maturity": 1.5550992470910336,
+      "coupon_percent": 18.1,
+      "key_rate": 14.0,
+      "log_prev_month_value": 17.148905077654348
+    },
+    "expected_sklearn_percent": 15.600782169484509
+  },
+  {
+    "features": {
+      "years_to_maturity": 1.4674880219028064,
+      "coupon_percent": 9.0,
+      "key_rate": 14.0,
+      "log_prev_month_value": 15.262443329040837
+    },
+    "expected_sklearn_percent": 14.845637773979828
+  },
+  {
+    "features": {
+      "years_to_maturity": 2.5489390828199863,
+      "coupon_percent": 9.1,
+      "key_rate": 14.0,
+      "log_prev_month_value": 15.151444216013907
+    },
+    "expected_sklearn_percent": 14.868582793703695
+  },
+  {
+    "features": {
+      "years_to_maturity": 2.674880219028063,
+      "coupon_percent": 9.1,
+      "key_rate": 14.0,
+      "log_prev_month_value": 16.226768398116025
+    },
+    "expected_sklearn_percent": 14.935070974652234
+  },
+  {
+    "features": {
+      "years_to_maturity": 2.5598904859685145,
+      "coupon_percent": 9.0,
+      "key_rate": 14.0,
+      "log_prev_month_value": 13.886972711596504
+    },
+    "expected_sklearn_percent": 13.217798874788304
+  },
+  {
+    "features": {
+      "years_to_maturity": 2.836413415468857,
+      "coupon_percent": 9.0,
+      "key_rate": 14.0,
+      "log_prev_month_value": 14.094131880518393
+    },
+    "expected_sklearn_percent": 12.611877598058594
+  },
+  {
+    "features": {
+      "years_to_maturity": 3.1129363449691994,
+      "coupon_percent": 9.0,
+      "key_rate": 14.0,
+      "log_prev_month_value": 15.368226086189571
+    },
+    "expected_sklearn_percent": 14.868582793703695
+  },
+  {
+    "features": {
+      "years_to_maturity": 3.268993839835729,
+      "coupon_percent": 7.15,
+      "key_rate": 14.0,
+      "log_prev_month_value": 17.848654008585797
+    },
+    "expected_sklearn_percent": 14.986177005694293
+  },
+  {
+    "features": {
+      "years_to_maturity": 1.0403832991101984,
+      "coupon_percent": 6.55,
+      "key_rate": 14.0,
+      "log_prev_month_value": 16.895351425339758
+    },
+    "expected_sklearn_percent": 14.922704565533895
+  },
+  {
+    "features": {
+      "years_to_maturity": 1.8015058179329226,
+      "coupon_percent": 7.69,
+      "key_rate": 14.0,
+      "log_prev_month_value": 16.151318151130706
+    },
+    "expected_sklearn_percent": 14.904304811016866
+  },
+  {
+    "features": {
+      "years_to_maturity": 4.030116358658453,
+      "coupon_percent": 7.0,
+      "key_rate": 14.0,
+      "log_prev_month_value": 17.2590841305575
+    },
+    "expected_sklearn_percent": 14.986177005694293
+  },
+  {
+    "features": {
+      "years_to_maturity": 4.791238877481177,
+      "coupon_percent": 7.92,
+      "key_rate": 14.0,
+      "log_prev_month_value": 14.904368594887783
+    },
+    "expected_sklearn_percent": 14.927249830740731
+  },
+  {
+    "features": {
+      "years_to_maturity": 4.791238877481177,
+      "coupon_percent": 7.92,
+      "key_rate": 14.0,
+      "log_prev_month_value": 16.106930866054274
+    },
+    "expected_sklearn_percent": 14.927249830740731
+  },
+  {
+    "features": {
+      "years_to_maturity": 0.7748117727583846,
+      "coupon_percent": 6.59,
+      "key_rate": 14.0,
+      "log_prev_month_value": 17.95732236047141
+    },
+    "expected_sklearn_percent": 14.922704565533895
+  },
+  {
+    "features": {
+      "years_to_maturity": 0.7775496235455168,
+      "coupon_percent": 6.85,
+      "key_rate": 14.0,
+      "log_prev_month_value": 17.60812664395017
+    },
+    "expected_sklearn_percent": 14.922704565533895
+  },
+  {
+    "features": {
+      "years_to_maturity": 1.6317590691307324,
+      "coupon_percent": 8.13,
+      "key_rate": 14.0,
+      "log_prev_month_value": 14.984907507461179
+    },
+    "expected_sklearn_percent": 14.845637773979828
+  },
+  {
+    "features": {
+      "years_to_maturity": 1.7138945927446954,
+      "coupon_percent": 7.38,
+      "key_rate": 14.0,
+      "log_prev_month_value": 17.728976855345323
+    },
+    "expected_sklearn_percent": 14.963231985970427
+  },
+  {
+    "features": {
+      "years_to_maturity": 0.8323066392881588,
+      "coupon_percent": 10.65,
+      "key_rate": 14.0,
+      "log_prev_month_value": 18.0607793205222
+    },
+    "expected_sklearn_percent": 14.922704565533895
+  },
+  {
+    "features": {
+      "years_to_maturity": 0.8706365503080082,
+      "coupon_percent": 10.2,
+      "key_rate": 14.0,
+      "log_prev_month_value": 20.609175355898703
+    },
+    "expected_sklearn_percent": 14.922704565533895
+  }
+]

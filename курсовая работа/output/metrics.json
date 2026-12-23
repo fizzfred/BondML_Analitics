@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "data_status": "real_moex_history",
+  "observation_start": "2025-06-01",
+  "observation_end": "2026-11-30",
+  "train_through_month": "2026-07",
+  "test_from_month": "2026-08",
+  "train_rows": 961,
+  "test_rows": 341,
+  "total_bonds": 86,
+  "total_months": 18,
+  "latest_month_bonds": 86,
+  "feature_names": [
+    "years_to_maturity",
+    "coupon_percent",
+    "key_rate",
+    "log_prev_month_value"
+  ],
+  "metrics": {
+    "linear_regression": {
+      "mae_pp": 1.962956,
+      "rmse_pp": 6.137829,
+      "r2": 0.03634
+    },
+    "random_forest": {
+      "mae_pp": 1.691345,
+      "rmse_pp": 5.522268,
+      "r2": 0.219938
+    }
+  },
+  "feature_importance": {
+    "years_to_maturity": 0.02434899,
+    "coupon_percent": 0.55214757,
+    "key_rate": 0.04833665,
+    "log_prev_month_value": 0.37516679
+  },
+  "json_parity_max_abs_diff_pp": 5.329070518200751e-15,
+  "provenance": {
+    "source_moex": "https://iss.moex.com/iss/",
+    "source_cbr": "https://www.cbr.ru/hd_base/KeyRate/",
+    "board": "TQCB",
+    "observation_start": "2025-06-01",
+    "observation_end": "2026-11-30",
+    "n_bonds": 86,
+    "n_months": 18,
+    "n_observations": 1302,
+    "n_download_errors": 0,
+    "target": "ytm_percent",
+    "yield_source_counts": {
+      "YIELDCLOSE": 1302
+    },
+    "categorical_features": [],
+    "limitations": [
+      "Selection uses currently listed TQCB issues (survivorship bias)",
+      "Constant historical coupon and offer/face-value filters are proxies, not an audited fixed-coupon certificate",
+      "YIELDCLOSE / YIELD may not always match a pure yield-to-maturity measure: check instrument's cash flows",
+      "Last traded day in month can differ between securities",
+      "Illiquid and extreme-yield observations are excluded by filter",
+      "All input features are as-of-observation or lagged; price excluded",
+      "Sector omitted: official point-in-time issuer sector mapping not obtained",
+      "Rating omitted: historical release-dated issuer/issue ratings not collected"
+    ]
+  },
+  "interpretation": "Cross-sectional estimate of expected observed YTM, not future realized return, fair price, or probability of default"
+}

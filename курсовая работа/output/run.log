@@ -1,0 +1,26 @@
+2026-12-10 22:34:14,580 | INFO | Starting REAL-data-only training (CPU)
+2026-12-10 22:34:14,581 | INFO | Observation period 2025-06-01 -> 2026-11-30 (18 months)
+2026-12-10 22:34:17,805 | ERROR | STOPPED: Repeated MOEX ISS page for engines/stock/markets/bonds/boards/TQCB/securities.json; pagination not supported
+2026-12-10 22:42:24,983 | INFO | Starting REAL-data-only training (CPU)
+2026-12-10 22:42:24,985 | INFO | Observation period 2025-06-01 -> 2026-11-30 (18 months)
+2026-12-10 22:42:26,820 | INFO | MOEX registry: 3032 entries, columns: SECID, BOARDID, SHORTNAME, PREVWAPRICE, YIELDATPREVWAPRICE, COUPONVALUE, NEXTCOUPON, ACCRUEDINT, PREVPRICE, LOTSIZE, FACEVALUE, BOARDNAME, STATUS, MATDATE, DECIMALS, COUPONPERIOD, ISSUESIZE, PREVLEGALCLOSEPRICE, PREVDATE, SECNAME, REMARKS, MARKETCODE, INSTRID, SECTORID, MINSTEP, FACEUNIT, BUYBACKPRICE, BUYBACKDATE, ISIN, LATNAME, REGNUMBER, CURRENCYID, ISSUESIZEPLACED, LISTLEVEL, SECTYPE, COUPONPERCENT, OFFERDATE, SETTLEDATE, LOTVALUE, FACEVALUEONSETTLEDATE, CALLOPTIONDATE, PUTOPTIONDATE, DATEYIELDFROMISSUER, BONDTYPE, BONDSUBTYPE, COUPON_DETAILS, FACEVALUE_TYPE
+2026-12-10 22:42:26,938 | INFO | Candidates after screening: 240. This is NOT a guarantee of fixed coupon / no amortization.
+2026-12-10 22:42:28,329 | INFO | CBR rates: 424 dated records (2025-04-01 to 2026-11-30)
+2026-12-10 22:42:57,542 | INFO | Checked 20/240; eligible bonds 7/90; errors 0
+2026-12-10 22:43:23,210 | INFO | Checked 40/240; eligible bonds 16/90; errors 0
+2026-12-10 22:43:52,127 | INFO | Checked 60/240; eligible bonds 22/90; errors 0
+2026-12-10 22:44:17,535 | INFO | Checked 80/240; eligible bonds 32/90; errors 0
+2026-12-10 22:44:48,827 | INFO | Checked 100/240; eligible bonds 42/90; errors 0
+2026-12-10 22:45:16,672 | INFO | Checked 120/240; eligible bonds 47/90; errors 0
+2026-12-10 22:45:44,345 | WARNING | Retrying (Retry(total=3, connect=3, read=4, redirect=None, status=None)) after connection broken by 'ConnectTimeoutError(<HTTPSConnection(host='iss.moex.com', port=443) at 0x788c88a72f90>, 'Connection to iss.moex.com timed out. (connect timeout=12)')': /iss/history/engines/stock/markets/bonds/boards/TQCB/securities/RU000A10DJA3.json?from=2025-05-01&till=2026-11-30&iss.only=history&iss.meta=off&start=260
+2026-12-10 22:46:01,253 | INFO | Checked 140/240; eligible bonds 52/90; errors 0
+2026-12-10 22:46:29,013 | INFO | Checked 160/240; eligible bonds 62/90; errors 0
+2026-12-10 22:46:57,166 | INFO | Checked 180/240; eligible bonds 69/90; errors 0
+2026-12-10 22:47:29,273 | INFO | Checked 200/240; eligible bonds 73/90; errors 0
+2026-12-10 22:48:00,163 | INFO | Checked 220/240; eligible bonds 80/90; errors 0
+2026-12-10 22:48:30,215 | INFO | Checked 240/240; eligible bonds 86/90; errors 0
+2026-12-10 22:48:30,460 | INFO | linear_regression on REAL held-out rows: {'mae_pp': 1.962956, 'rmse_pp': 6.137829, 'r2': 0.03634}
+2026-12-10 22:48:30,461 | INFO | random_forest on REAL held-out rows: {'mae_pp': 1.691345, 'rmse_pp': 5.522268, 'r2': 0.219938}
+2026-12-10 22:48:30,504 | INFO | Export parity checked on 341 real holdout rows, max abs difference 5.33e-15
+2026-12-10 22:48:31,641 | INFO | SUCCESS — outputs in /content/output
+2026-12-10 22:48:31,641 | INFO | Model metrics: {'linear_regression': {'mae_pp': 1.962956, 'rmse_pp': 6.137829, 'r2': 0.03634}, 'random_forest': {'mae_pp': 1.691345, 'rmse_pp': 5.522268, 'r2': 0.219938}}

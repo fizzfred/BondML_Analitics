@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bondml-analytics"
+version = "0.1.0"
+description = "Market data collection and bond yield modeling"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "beautifulsoup4>=4.12,<5",
+    "matplotlib>=3.7,<4",
+    "numpy>=1.24,<3",
+    "pandas>=2.0,<3",
+    "requests>=2.31,<3",
+    "scikit-learn>=1.3,<2",
+]
+
+[project.optional-dependencies]
+report = ["markdown>=3.7,<4"]
+
+[project.scripts]
+bondml = "run_pipeline:main"
+bondml-collect = "services.market_data.cli:main"
+bondml-train = "services.training.cli:main"
+
+[tool.setuptools]
+py-modules = ["run_pipeline"]
+
+[tool.setuptools.packages.find]
+include = ["services", "services.market_data*", "services.training*", "src"]

@@ -1,0 +1,1297 @@
+{
+  "schema_version": 1,
+  "as_of_month": "2026-11",
+  "data_status": "real_moex_history",
+  "bonds": [
+    {
+      "secid": "RU000A0JTU85",
+      "isin": "RU000A0JTU85",
+      "name": "РЖД-28 обл",
+      "as_of": "2026-11-30",
+      "maturity_date": "2028-03-21",
+      "market_ytm_percent": 15.27,
+      "model_ytm_percent": 15.476168993187121,
+      "features": {
+        "years_to_maturity": 1.3059548254620124,
+        "coupon_percent": 18.1,
+        "key_rate": 14.0,
+        "log_prev_month_value": 16.82673564075874
+      }
+    },
+    {
+      "secid": "RU000A0ZYVU5",
+      "isin": "RU000A0ZYVU5",
+      "name": "Роснфт2P5",
+      "as_of": "2026-11-30",
+      "maturity_date": "2028-02-18",
+      "market_ytm_percent": 15.07,
+      "model_ytm_percent": 14.805110353543293,
+      "features": {
+        "years_to_maturity": 1.218343600273785,
+        "coupon_percent": 9.0,
+        "key_rate": 14.0,
+        "log_prev_month_value": 15.558502382769326
+      }
+    },
+    {
+      "secid": "RU000A0ZZDB0",
+      "isin": "RU000A0ZZDB0",
+      "name": "ЕАБР 1Р-01",
+      "as_of": "2026-11-18",
+      "maturity_date": "2028-07-11",
+      "market_ytm_percent": 11.97,
+      "model_ytm_percent": 13.726932490279953,
+      "features": {
+        "years_to_maturity": 1.6454483230663928,
+        "coupon_percent": 8.2,
+        "key_rate": 14.0,
+        "log_prev_month_value": 11.078173142737128
+      }
+    },
+    {
+      "secid": "RU000A1007Z2",
+      "isin": "RU000A1007Z2",
+      "name": "РЖД 1Р-13R",
+      "as_of": "2026-11-30",
+      "maturity_date": "2029-03-19",
+      "market_ytm_percent": 16.23,
+      "model_ytm_percent": 14.868582793703691,
+      "features": {
+        "years_to_maturity": 2.299794661190965,
+        "coupon_percent": 9.1,
+        "key_rate": 14.0,
+        "log_prev_month_value": 15.096702536773726
+      }
+    },
+    {
+      "secid": "RU000A1008D7",
+      "isin": "RU000A1008D7",
+      "name": "РЖД 1Р-14R",
+      "as_of": "2026-11-30",
+      "maturity_date": "2029-05-04",
+      "market_ytm_percent": 15.83,
+      "model_ytm_percent": 14.986177005694291,
+      "features": {
+        "years_to_maturity": 2.425735797399042,
+        "coupon_percent": 9.1,
+        "key_rate": 14.0,
+        "log_prev_month_value": 16.45927659846542
+      }
+    },
+    {
+      "secid": "RU000A1008P1",
+      "isin": "RU000A1008P1",
+      "name": "Роснфт2P6",
+      "as_of": "2026-11-30",
+      "maturity_date": "2029-03-23",
+      "market_ytm_percent": 14.21,
+      "model_ytm_percent": 14.201906720537313,
+      "features": {
+        "years_to_maturity": 2.3107460643394937,
+        "coupon_percent": 9.0,
+        "key_rate": 14.0,
+        "log_prev_month_value": 14.400915666989922
+      }
+    },
+    {
+      "secid": "RU000A100KY3",
+      "isin": "RU000A100KY3",
+      "name": "Роснфт2P8",
+      "as_of": "2026-11-30",
+      "maturity_date": "2029-07-02",
+      "market_ytm_percent": 10.13,
+      "model_ytm_percent": 13.16390232306416,
+      "features": {
+        "years_to_maturity": 2.5872689938398357,
+        "coupon_percent": 9.0,
+        "key_rate": 14.0,
+        "log_prev_month_value": 12.530930553335478
+      }
+    },
+    {
+      "secid": "RU000A100YQ0",
+      "isin": "RU000A100YQ0",
+      "name": "Роснфт2P9",
+      "as_of": "2026-11-30",
+      "maturity_date": "2029-10-11",
+      "market_ytm_percent": 12.1,
+      "model_ytm_percent": 12.517362644006797,
+      "features": {
+        "years_to_maturity": 2.863791923340178,
+        "coupon_percent": 9.0,
+        "key_rate": 14.0,
+        "log_prev_month_value": 13.241361496769636
+      }
+    },
+    {
+      "secid": "RU000A1017J5",
+      "isin": "RU000A1017J5",
+      "name": "Газпнф3P2R",
+      "as_of": "2026-11-30",
+      "maturity_date": "2029-12-07",
+      "market_ytm_percent": 15.8,
+      "model_ytm_percent": 14.986177005694291,
+      "features": {
+        "years_to_maturity": 3.0198494182067077,
+        "coupon_percent": 7.15,
+        "key_rate": 14.0,
+        "log_prev_month_value": 17.691146978301425
+      }
+    },
+    {
+      "secid": "RU000A101RV2",
+      "isin": "RU000A101RV2",
+      "name": "Казахст07",
+      "as_of": "2026-11-30",
+      "maturity_date": "2027-09-15",
+      "market_ytm_percent": 15.7,
+      "model_ytm_percent": 14.922704565533895,
+      "features": {
+        "years_to_maturity": 0.7912388774811773,
+        "coupon_percent": 6.55,
+        "key_rate": 14.0,
+        "log_prev_month_value": 17.016500296198394
+      }
+    },
+    {
+      "secid": "RU000A101RW0",
+      "isin": "RU000A101RW0",
+      "name": "Казахст08",
+      "as_of": "2026-11-30",
+      "maturity_date": "2028-06-19",
+      "market_ytm_percent": 15.81,
+      "model_ytm_percent": 14.904304811016862,
+      "features": {
+        "years_to_maturity": 1.5523613963039014,
+        "coupon_percent": 7.69,
+        "key_rate": 14.0,
+        "log_prev_month_value": 15.389988696934504
+      }
+    },
+    {
+      "secid": "RU000A101RZ3",
+      "isin": "RU000A101RZ3",
+      "name": "Казахст11",
+      "as_of": "2026-11-30",
+      "maturity_date": "2030-09-11",
+      "market_ytm_percent": 16.89,
+      "model_ytm_percent": 14.986177005694291,
+      "features": {
+        "years_to_maturity": 3.780971937029432,
+        "coupon_percent": 7.0,
+        "key_rate": 14.0,
+        "log_prev_month_value": 16.8447588518863
+      }
+    },
+    {
+      "secid": "RU000A101S08",
+      "isin": "RU000A101S08",
+      "name": "Казахст12",
+      "as_of": "2026-11-30",
+      "maturity_date": "2031-06-16",
+      "market_ytm_percent": 16.64,
+      "model_ytm_percent": 12.732454658014422,
+      "features": {
+        "years_to_maturity": 4.542094455852156,
+        "coupon_percent": 7.92,
+        "key_rate": 14.0,
+        "log_prev_month_value": 14.210241527455539
+      }
+    },
+    {
+      "secid": "RU000A101S16",
+      "isin": "RU000A101S16",
+      "name": "Казахст13",
+      "as_of": "2026-11-30",
+      "maturity_date": "2031-06-16",
+      "market_ytm_percent": 16.85,
+      "model_ytm_percent": 14.83762148022205,
+      "features": {
+        "years_to_maturity": 4.542094455852156,
+        "coupon_percent": 7.92,
+        "key_rate": 14.0,
+        "log_prev_month_value": 14.655939639350876
+      }
+    },
+    {
+      "secid": "RU000A101TB0",
+      "isin": "RU000A101TB0",
+      "name": "ВЭБ 1P-19",
+      "as_of": "2026-11-30",
+      "maturity_date": "2027-06-10",
+      "market_ytm_percent": 14.89,
+      "model_ytm_percent": 14.922704565533895,
+      "features": {
+        "years_to_maturity": 0.5256673511293635,
+        "coupon_percent": 6.59,
+        "key_rate": 14.0,
+        "log_prev_month_value": 17.520304539028416
+      }
+    },
+    {
+      "secid": "RU000A102QP4",
+      "isin": "RU000A102QP4",
+      "name": "РЖД 1Р-21R",
+      "as_of": "2026-11-30",
+      "maturity_date": "2027-06-11",
+      "market_ytm_percent": 14.53,
+      "model_ytm_percent": 14.922704565533895,
+      "features": {
+        "years_to_maturity": 0.5284052019164955,
+        "coupon_percent": 6.85,
+        "key_rate": 14.0,
+        "log_prev_month_value": 17.842127588890193
+      }
+    },
+    {
+      "secid": "RU000A1031U3",
+      "isin": "RU000A1031U3",
+      "name": "ВЭБ1P-26",
+      "as_of": "2026-11-30",
+      "maturity_date": "2028-04-18",
+      "market_ytm_percent": 15.43,
+      "model_ytm_percent": 14.922704565533895,
+      "features": {
+        "years_to_maturity": 1.3826146475017111,
+        "coupon_percent": 8.13,
+        "key_rate": 14.0,
+        "log_prev_month_value": 16.39372407165254
+      }
+    },
+    {
+      "secid": "RU000A1033Z8",
+      "isin": "RU000A1033Z8",
+      "name": "sМГор74-об",
+      "as_of": "2026-11-30",
+      "maturity_date": "2028-05-18",
+      "market_ytm_percent": 15.42,
+      "model_ytm_percent": 14.963231985970424,
+      "features": {
+        "years_to_maturity": 1.4647501711156743,
+        "coupon_percent": 7.38,
+        "key_rate": 14.0,
+        "log_prev_month_value": 17.623257732584563
+      }
+    },
+    {
+      "secid": "RU000A104XR2",
+      "isin": "RU000A104XR2",
+      "name": "Автодор3Р2",
+      "as_of": "2026-11-30",
+      "maturity_date": "2027-07-01",
+      "market_ytm_percent": 15.65,
+      "model_ytm_percent": 14.922704565533895,
+      "features": {
+        "years_to_maturity": 0.5831622176591376,
+        "coupon_percent": 10.65,
+        "key_rate": 14.0,
+        "log_prev_month_value": 18.631081624795325
+      }
+    },
+    {
+      "secid": "RU000A104Z48",
+      "isin": "RU000A104Z48",
+      "name": "sВЭБ2P-33",
+      "as_of": "2026-11-30",
+      "maturity_date": "2027-07-15",
+      "market_ytm_percent": 15.5,
+      "model_ytm_percent": 14.922704565533895,
+      "features": {
+        "years_to_maturity": 0.621492128678987,
+        "coupon_percent": 10.2,
+        "key_rate": 14.0,
+        "log_prev_month_value": 18.724334997044554
+      }
+    },
+    {
+      "secid": "RU000A105KR6",
+      "isin": "RU000A105KR6",
+      "name": "ВСК 1P-03R",
+      "as_of": "2026-11-30",
+      "maturity_date": "2027-11-30",
+      "market_ytm_percent": 16.52,
+      "model_ytm_percent": 14.922704565533895,
+      "features": {
+        "years_to_maturity": 0.999315537303217,
+        "coupon_percent": 11.25,
+        "key_rate": 14.0,
+        "log_prev_month_value": 16.90902005657147
+      }
+    },
+    {
+      "secid": "RU000A105TY3",
+      "isin": "RU000A105TY3",
+      "name": "ВымпелК1Р6",
+      "as_of": "2026-11-30",
+      "maturity_date": "2028-02-14",
+      "market_ytm_percent": 16.42,
+      "model_ytm_percent": 14.922704565533895,
+      "features": {
+        "years_to_maturity": 1.2073921971252566,
+        "coupon_percent": 10.55,
+        "key_rate": 14.0,
+        "log_prev_month_value": 16.2893920956119
+      }
+    },
+    {
+      "secid": "RU000A105VC5",
+      "isin": "RU000A105VC5",
+      "name": "Полюс Б1P3",
+      "as_of": "2026-11-30",
+      "maturity_date": "2028-02-11",
+      "market_ytm_percent": 14.81,
+      "model_ytm_percent": 14.922704565533895,
+      "features": {
+        "years_to_maturity": 1.1991786447638604,
+        "coupon_percent": 10.4,
+        "key_rate": 14.0,
+        "log_prev_month_value": 17.378297998524115
+      }
+    },
+    {
+      "secid": "RU000A105WP5",
+      "isin": "RU000A105WP5",
+      "name": "ВымпелК1Р7",
+      "as_of": "2026-11-30",
+      "maturity_date": "2029-02-12",
+      "market_ytm_percent": 16.14,
+      "model_ytm_percent": 14.986177005694291,
+      "features": {
+        "years_to_maturity": 2.2039698836413417,
+        "coupon_percent": 9.85,
+        "key_rate": 14.0,
+        "log_prev_month_value": 18.82150457062455
+      }
+    },
+    {
+      "secid": "RU000A105X80",
+      "isin": "RU000A105X80",
+      "name": "ВымпелК1Р8",
+      "as_of": "2026-11-30",
+      "maturity_date": "2029-03-09",
+      "market_ytm_percent": 16.04,
+      "model_ytm_percent": 14.986177005694291,
+      "features": {
+        "years_to_maturity": 2.272416153319644,
+        "coupon_percent": 8.02,
+        "key_rate": 14.0,
+        "log_prev_month_value": 16.619404342040585
+      }
+    },
+    {
+      "secid": "RU000A105XE7",
+      "isin": "RU000A105XE7",
+      "name": "ВымпелК1Р2",
+      "as_of": "2026-11-30",
+      "maturity_date": "2028-09-14",
+      "market_ytm_percent": 16.35,
+      "model_ytm_percent": 14.845637773979826,
+      "features": {
+        "years_to_maturity": 1.7905544147843941,
+        "coupon_percent": 9.3,
+        "key_rate": 14.0,
+        "log_prev_month_value": 15.71530967576639
+      }
+    },
+    {
+      "secid": "RU000A106P06",
+      "isin": "RU000A106P06",
+      "name": "ВСК 1P-04R",
+      "as_of": "2026-11-30",
+      "maturity_date": "2028-07-28",
+      "market_ytm_percent": 17.49,
+      "model_ytm_percent": 14.963231985970424,
+      "features": {
+        "years_to_maturity": 1.6591375770020533,
+        "coupon_percent": 12.0,
+        "key_rate": 14.0,
+        "log_prev_month_value": 17.54169343166752
+      }
+    },
+    {
+      "secid": "RU000A106TR5",
+      "isin": "RU000A106TR5",
+      "name": "ВымпелК3Р3",
+      "as_of": "2026-11-27",
+      "maturity_date": "2029-02-12",
+      "market_ytm_percent": 11.46,
+      "model_ytm_percent": 13.524403462535,
+      "features": {
+        "years_to_maturity": 2.212183436002738,
+        "coupon_percent": 9.85,
+        "key_rate": 14.0,
+        "log_prev_month_value": 9.465532826538961
+      }
+    },
+    {
+      "secid": "RU000A107936",
+      "isin": "RU000A107936",
+      "name": "РЖД 1Р-29R",
+      "as_of": "2026-11-30",
+      "maturity_date": "2030-11-15",
+      "market_ytm_percent": 12.65,
+      "model_ytm_percent": 12.500956371429364,
+      "features": {
+        "years_to_maturity": 3.9589322381930185,
+        "coupon_percent": 12.55,
+        "key_rate": 14.0,
+        "log_prev_month_value": 12.980576746730438
+      }
+    },
+    {
+      "secid": "RU000A107B19",
+      "isin": "RU000A107B19",
+      "name": "Новосиб 23",
+      "as_of": "2026-11-30",
+      "maturity_date": "2030-11-22",
+      "market_ytm_percent": 16.38,
+      "model_ytm_percent": 14.986177005694291,
+      "features": {
+        "years_to_maturity": 3.978097193702943,
+        "coupon_percent": 12.75,
+        "key_rate": 14.0,
+        "log_prev_month_value": 16.875891801243668
+      }
+    },
+    {
+      "secid": "RU000A107PU5",
+      "isin": "RU000A107PU5",
+      "name": "РЖД 1Р-30R",
+      "as_of": "2026-11-30",
+      "maturity_date": "2031-02-03",
+      "market_ytm_percent": 10.83,
+      "model_ytm_percent": 12.515394837070005,
+      "features": {
+        "years_to_maturity": 4.177960301163586,
+        "coupon_percent": 12.4,
+        "key_rate": 14.0,
+        "log_prev_month_value": 12.653608887658898
+      }
+    },
+    {
+      "secid": "RU000A107XD5",
+      "isin": "RU000A107XD5",
+      "name": "ВЭБ2Р-44",
+      "as_of": "2026-11-30",
+      "maturity_date": "2027-12-09",
+      "market_ytm_percent": 12.07,
+      "model_ytm_percent": 13.404107341845343,
+      "features": {
+        "years_to_maturity": 1.0239561943874058,
+        "coupon_percent": 15.2,
+        "key_rate": 14.0,
+        "log_prev_month_value": 13.368461759068893
+      }
+    },
+    {
+      "secid": "RU000A10ASY0",
+      "isin": "RU000A10ASY0",
+      "name": "РЖД 1Р-34R",
+      "as_of": "2026-11-12",
+      "maturity_date": "2028-07-03",
+      "market_ytm_percent": 11.95,
+      "model_ytm_percent": 17.15472433669333,
+      "features": {
+        "years_to_maturity": 1.6399726214921286,
+        "coupon_percent": 20.1,
+        "key_rate": 14.0,
+        "log_prev_month_value": null
+      }
+    },
+    {
+      "secid": "RU000A10AUE8",
+      "isin": "RU000A10AUE8",
+      "name": "РЖД 1Р-36R",
+      "as_of": "2026-11-30",
+      "maturity_date": "2028-11-22",
+      "market_ytm_percent": 14.83,
+      "model_ytm_percent": 15.648341049022601,
+      "features": {
+        "years_to_maturity": 1.9794661190965093,
+        "coupon_percent": 19.95,
+        "key_rate": 14.0,
+        "log_prev_month_value": 19.321484216147294
+      }
+    },
+    {
+      "secid": "RU000A10AZ45",
+      "isin": "RU000A10AZ45",
+      "name": "РЖД 1Р-37R",
+      "as_of": "2026-11-30",
+      "maturity_date": "2028-08-24",
+      "market_ytm_percent": 14.63,
+      "model_ytm_percent": 15.880160817352413,
+      "features": {
+        "years_to_maturity": 1.73305954825462,
+        "coupon_percent": 19.5,
+        "key_rate": 14.0,
+        "log_prev_month_value": 20.058780152091217
+      }
+    },
+    {
+      "secid": "RU000A10AZ60",
+      "isin": "RU000A10AZ60",
+      "name": "РЖД 1Р-38R",
+      "as_of": "2026-11-30",
+      "maturity_date": "2030-03-02",
+      "market_ytm_percent": 15.97,
+      "model_ytm_percent": 15.797771131731759,
+      "features": {
+        "years_to_maturity": 3.252566735112936,
+        "coupon_percent": 17.9,
+        "key_rate": 14.0,
+        "log_prev_month_value": 20.32607542203999
+      }
+    },
+    {
+      "secid": "RU000A10B933",
+      "isin": "RU000A10B933",
+      "name": "Селигдар3Р",
+      "as_of": "2026-11-30",
+      "maturity_date": "2027-09-25",
+      "market_ytm_percent": 22.18,
+      "model_ytm_percent": 17.666602385950018,
+      "features": {
+        "years_to_maturity": 0.8186173853524983,
+        "coupon_percent": 23.25,
+        "key_rate": 14.0,
+        "log_prev_month_value": 19.89157536722175
+      }
+    },
+    {
+      "secid": "RU000A10BBE6",
+      "isin": "RU000A10BBE6",
+      "name": "Новотр 1Р6",
+      "as_of": "2026-11-30",
+      "maturity_date": "2028-09-22",
+      "market_ytm_percent": 17.58,
+      "model_ytm_percent": 15.714222184845491,
+      "features": {
+        "years_to_maturity": 1.8124572210814511,
+        "coupon_percent": 18.75,
+        "key_rate": 14.0,
+        "log_prev_month_value": 18.150220259668025
+      }
+    },
+    {
+      "secid": "RU000A10BFG2",
+      "isin": "RU000A10BFG2",
+      "name": "Атомэнпр05",
+      "as_of": "2026-11-30",
+      "maturity_date": "2030-04-11",
+      "market_ytm_percent": 16.08,
+      "model_ytm_percent": 15.93455198268121,
+      "features": {
+        "years_to_maturity": 3.36208076659822,
+        "coupon_percent": 17.3,
+        "key_rate": 14.0,
+        "log_prev_month_value": 20.64487263010639
+      }
+    },
+    {
+      "secid": "RU000A10BK17",
+      "isin": "RU000A10BK17",
+      "name": "Газпн3P15R",
+      "as_of": "2026-11-30",
+      "maturity_date": "2030-04-11",
+      "market_ytm_percent": 16.32,
+      "model_ytm_percent": 14.986177005694291,
+      "features": {
+        "years_to_maturity": 3.36208076659822,
+        "coupon_percent": 2.0,
+        "key_rate": 14.0,
+        "log_prev_month_value": 20.66956967018245
+      }
+    },
+    {
+      "secid": "RU000A10BNF8",
+      "isin": "RU000A10BNF8",
+      "name": "РусГидБП13",
+      "as_of": "2026-11-30",
+      "maturity_date": "2027-08-11",
+      "market_ytm_percent": 14.47,
+      "model_ytm_percent": 15.755683435338673,
+      "features": {
+        "years_to_maturity": 0.6954140999315537,
+        "coupon_percent": 17.35,
+        "key_rate": 14.0,
+        "log_prev_month_value": 19.04008042445764
+      }
+    },
+    {
+      "secid": "RU000A10BQB0",
+      "isin": "RU000A10BQB0",
+      "name": "ГТЛК 2P-08",
+      "as_of": "2026-11-30",
+      "maturity_date": "2028-05-18",
+      "market_ytm_percent": 18.25,
+      "model_ytm_percent": 15.880160817352413,
+      "features": {
+        "years_to_maturity": 1.4647501711156743,
+        "coupon_percent": 19.5,
+        "key_rate": 14.0,
+        "log_prev_month_value": 19.17062316477383
+      }
+    },
+    {
+      "secid": "RU000A10BSL5",
+      "isin": "RU000A10BSL5",
+      "name": "РостелP17R",
+      "as_of": "2026-11-30",
+      "maturity_date": "2027-09-29",
+      "market_ytm_percent": 14.91,
+      "model_ytm_percent": 14.790069577501786,
+      "features": {
+        "years_to_maturity": 0.8295687885010267,
+        "coupon_percent": 16.5,
+        "key_rate": 14.0,
+        "log_prev_month_value": 17.79873751796588
+      }
+    },
+    {
+      "secid": "RU000A10BT34",
+      "isin": "RU000A10BT34",
+      "name": "Россет1Р17",
+      "as_of": "2026-11-30",
+      "maturity_date": "2027-06-07",
+      "market_ytm_percent": 14.43,
+      "model_ytm_percent": 14.773283373979279,
+      "features": {
+        "years_to_maturity": 0.5174537987679672,
+        "coupon_percent": 16.0,
+        "key_rate": 14.0,
+        "log_prev_month_value": 17.596292020203286
+      }
+    },
+    {
+      "secid": "RU000A10BU31",
+      "isin": "RU000A10BU31",
+      "name": "КАМАЗ БП15",
+      "as_of": "2026-11-30",
+      "maturity_date": "2027-06-10",
+      "market_ytm_percent": 18.94,
+      "model_ytm_percent": 16.016878989759714,
+      "features": {
+        "years_to_maturity": 0.5256673511293635,
+        "coupon_percent": 18.0,
+        "key_rate": 14.0,
+        "log_prev_month_value": 19.808928799118586
+      }
+    },
+    {
+      "secid": "RU000A10BW96",
+      "isin": "RU000A10BW96",
+      "name": "СамолетP18",
+      "as_of": "2026-11-13",
+      "maturity_date": "2029-06-06",
+      "market_ytm_percent": 77.28,
+      "model_ytm_percent": 22.18196216365736,
+      "features": {
+        "years_to_maturity": 2.5626283367556466,
+        "coupon_percent": 24.0,
+        "key_rate": 14.0,
+        "log_prev_month_value": 20.696097827933787
+      }
+    },
+    {
+      "secid": "RU000A10BWC6",
+      "isin": "RU000A10BWC6",
+      "name": "iПозитивР3",
+      "as_of": "2026-11-30",
+      "maturity_date": "2028-04-12",
+      "market_ytm_percent": 16.05,
+      "model_ytm_percent": 16.016878989759714,
+      "features": {
+        "years_to_maturity": 1.3661875427789185,
+        "coupon_percent": 18.0,
+        "key_rate": 14.0,
+        "log_prev_month_value": 19.641796687858214
+      }
+    },
+    {
+      "secid": "RU000A10C5L7",
+      "isin": "RU000A10C5L7",
+      "name": "Селигдар4Р",
+      "as_of": "2026-11-30",
+      "maturity_date": "2028-01-08",
+      "market_ytm_percent": 20.68,
+      "model_ytm_percent": 16.016878989759714,
+      "features": {
+        "years_to_maturity": 1.106091718001369,
+        "coupon_percent": 19.0,
+        "key_rate": 14.0,
+        "log_prev_month_value": 19.841103191778608
+      }
+    },
+    {
+      "secid": "RU000A10C618",
+      "isin": "RU000A10C618",
+      "name": "Магнит4P08",
+      "as_of": "2026-11-30",
+      "maturity_date": "2027-09-12",
+      "market_ytm_percent": 14.81,
+      "model_ytm_percent": 14.922704565533895,
+      "features": {
+        "years_to_maturity": 0.783025325119781,
+        "coupon_percent": 14.95,
+        "key_rate": 14.0,
+        "log_prev_month_value": 19.143887655636963
+      }
+    },
+    {
+      "secid": "RU000A10C6F7",
+      "isin": "RU000A10C6F7",
+      "name": "sГТЛК 2P-9",
+      "as_of": "2026-11-30",
+      "maturity_date": "2029-07-04",
+      "market_ytm_percent": 19.23,
+      "model_ytm_percent": 16.38747964405051,
+      "features": {
+        "years_to_maturity": 2.5927446954141,
+        "coupon_percent": 16.75,
+        "key_rate": 14.0,
+        "log_prev_month_value": 20.17259668199625
+      }
+    },
+    {
+      "secid": "RU000A10C6L5",
+      "isin": "RU000A10C6L5",
+      "name": "Атомэнпр07",
+      "as_of": "2026-11-30",
+      "maturity_date": "2030-07-19",
+      "market_ytm_percent": 16.03,
+      "model_ytm_percent": 14.986177005694291,
+      "features": {
+        "years_to_maturity": 3.6331279945242985,
+        "coupon_percent": 14.35,
+        "key_rate": 14.0,
+        "log_prev_month_value": 20.895933681325765
+      }
+    },
+    {
+      "secid": "RU000A10C6P6",
+      "isin": "RU000A10C6P6",
+      "name": "АФБАНК1Р15",
+      "as_of": "2026-11-30",
+      "maturity_date": "2028-07-09",
+      "market_ytm_percent": 17.31,
+      "model_ytm_percent": 16.39279000584019,
+      "features": {
+        "years_to_maturity": 1.6071184120465434,
+        "coupon_percent": 16.75,
+        "key_rate": 14.0,
+        "log_prev_month_value": 18.670742560375835
+      }
+    },
+    {
+      "secid": "RU000A10C8C0",
+      "isin": "RU000A10C8C0",
+      "name": "РЖД 1Р-44R",
+      "as_of": "2026-11-30",
+      "maturity_date": "2029-02-10",
+      "market_ytm_percent": 16.03,
+      "model_ytm_percent": 14.986177005694291,
+      "features": {
+        "years_to_maturity": 2.198494182067077,
+        "coupon_percent": 13.95,
+        "key_rate": 14.0,
+        "log_prev_month_value": 21.09021096830152
+      }
+    },
+    {
+      "secid": "RU000A10C8T4",
+      "isin": "RU000A10C8T4",
+      "name": "СибурХ1Р07",
+      "as_of": "2026-11-30",
+      "maturity_date": "2029-02-11",
+      "market_ytm_percent": 15.69,
+      "model_ytm_percent": 14.986177005694291,
+      "features": {
+        "years_to_maturity": 2.2012320328542097,
+        "coupon_percent": 13.95,
+        "key_rate": 14.0,
+        "log_prev_month_value": 21.63216323221825
+      }
+    },
+    {
+      "secid": "RU000A10CC24",
+      "isin": "RU000A10CC24",
+      "name": "РусГид2Р07",
+      "as_of": "2026-11-30",
+      "maturity_date": "2028-07-26",
+      "market_ytm_percent": 15.37,
+      "model_ytm_percent": 14.963231985970424,
+      "features": {
+        "years_to_maturity": 1.6536618754277892,
+        "coupon_percent": 13.85,
+        "key_rate": 14.0,
+        "log_prev_month_value": 20.35339635989081
+      }
+    },
+    {
+      "secid": "RU000A10CDZ5",
+      "isin": "RU000A10CDZ5",
+      "name": "РЖД 1Р-45R",
+      "as_of": "2026-11-30",
+      "maturity_date": "2029-06-24",
+      "market_ytm_percent": 16.22,
+      "model_ytm_percent": 14.986177005694291,
+      "features": {
+        "years_to_maturity": 2.565366187542779,
+        "coupon_percent": 13.85,
+        "key_rate": 14.0,
+        "log_prev_month_value": 19.30945418983984
+      }
+    },
+    {
+      "secid": "RU000A10CKZ0",
+      "isin": "RU000A10CKZ0",
+      "name": "ЕврХол3P04",
+      "as_of": "2026-11-30",
+      "maturity_date": "2028-02-13",
+      "market_ytm_percent": 16.29,
+      "model_ytm_percent": 14.922704565533895,
+      "features": {
+        "years_to_maturity": 1.2046543463381245,
+        "coupon_percent": 13.9,
+        "key_rate": 14.0,
+        "log_prev_month_value": 20.449370230406203
+      }
+    },
+    {
+      "secid": "RU000A10CL07",
+      "isin": "RU000A10CL07",
+      "name": "Магнит4P09",
+      "as_of": "2026-11-30",
+      "maturity_date": "2027-08-17",
+      "market_ytm_percent": 14.49,
+      "model_ytm_percent": 14.922704565533895,
+      "features": {
+        "years_to_maturity": 0.7118412046543463,
+        "coupon_percent": 13.3,
+        "key_rate": 14.0,
+        "log_prev_month_value": 17.96807403020512
+      }
+    },
+    {
+      "secid": "RU000A10CMD3",
+      "isin": "RU000A10CMD3",
+      "name": "РостелP19R",
+      "as_of": "2026-11-30",
+      "maturity_date": "2027-10-22",
+      "market_ytm_percent": 15.24,
+      "model_ytm_percent": 14.922704565533895,
+      "features": {
+        "years_to_maturity": 0.892539356605065,
+        "coupon_percent": 13.3,
+        "key_rate": 14.0,
+        "log_prev_month_value": 17.47485452731481
+      }
+    },
+    {
+      "secid": "RU000A10CMT9",
+      "isin": "RU000A10CMT9",
+      "name": "ЯНДЕКС1Р2",
+      "as_of": "2026-11-30",
+      "maturity_date": "2028-02-26",
+      "market_ytm_percent": 15.17,
+      "model_ytm_percent": 14.922704565533895,
+      "features": {
+        "years_to_maturity": 1.2402464065708418,
+        "coupon_percent": 13.5,
+        "key_rate": 14.0,
+        "log_prev_month_value": 19.703715224313008
+      }
+    },
+    {
+      "secid": "RU000A10CP78",
+      "isin": "RU000A10CP78",
+      "name": "ПСБ 4P-01",
+      "as_of": "2026-11-30",
+      "maturity_date": "2028-09-05",
+      "market_ytm_percent": 15.6,
+      "model_ytm_percent": 14.963231985970424,
+      "features": {
+        "years_to_maturity": 1.7659137577002053,
+        "coupon_percent": 14.25,
+        "key_rate": 14.0,
+        "log_prev_month_value": 19.880586617563843
+      }
+    },
+    {
+      "secid": "RU000A10CT33",
+      "isin": "RU000A10CT33",
+      "name": "Атомэнпр08",
+      "as_of": "2026-11-30",
+      "maturity_date": "2030-09-17",
+      "market_ytm_percent": 15.93,
+      "model_ytm_percent": 14.986177005694291,
+      "features": {
+        "years_to_maturity": 3.7973990417522243,
+        "coupon_percent": 14.7,
+        "key_rate": 14.0,
+        "log_prev_month_value": 19.087915225769443
+      }
+    },
+    {
+      "secid": "RU000A10CWF7",
+      "isin": "RU000A10CWF7",
+      "name": "ПГК3Р01",
+      "as_of": "2026-11-30",
+      "maturity_date": "2028-09-14",
+      "market_ytm_percent": 17.21,
+      "model_ytm_percent": 15.311836428054045,
+      "features": {
+        "years_to_maturity": 1.7905544147843941,
+        "coupon_percent": 15.75,
+        "key_rate": 14.0,
+        "log_prev_month_value": 18.94334685466483
+      }
+    },
+    {
+      "secid": "RU000A10D3C0",
+      "isin": "RU000A10D3C0",
+      "name": "РусГид2Р08",
+      "as_of": "2026-11-30",
+      "maturity_date": "2028-09-28",
+      "market_ytm_percent": 15.44,
+      "model_ytm_percent": 14.963231985970424,
+      "features": {
+        "years_to_maturity": 1.8288843258042438,
+        "coupon_percent": 15.45,
+        "key_rate": 14.0,
+        "log_prev_month_value": 19.15618115792768
+      }
+    },
+    {
+      "secid": "RU000A10DA74",
+      "isin": "RU000A10DA74",
+      "name": "ЭталонФин4",
+      "as_of": "2026-11-30",
+      "maturity_date": "2027-11-11",
+      "market_ytm_percent": 35.3,
+      "model_ytm_percent": 21.578280303969617,
+      "features": {
+        "years_to_maturity": 0.947296372347707,
+        "coupon_percent": 20.0,
+        "key_rate": 14.0,
+        "log_prev_month_value": 20.499128431297553
+      }
+    },
+    {
+      "secid": "RU000A10DBM5",
+      "isin": "RU000A10DBM5",
+      "name": "ТБ-5_01",
+      "as_of": "2026-11-30",
+      "maturity_date": "2030-06-24",
+      "market_ytm_percent": 17.77,
+      "model_ytm_percent": 15.929048064185912,
+      "features": {
+        "years_to_maturity": 3.564681724845996,
+        "coupon_percent": 17.3,
+        "key_rate": 14.0,
+        "log_prev_month_value": 18.894226953967454
+      }
+    },
+    {
+      "secid": "RU000A10DG60",
+      "isin": "RU000A10DG60",
+      "name": "Новосиб 27",
+      "as_of": "2026-11-30",
+      "maturity_date": "2029-10-13",
+      "market_ytm_percent": 16.45,
+      "model_ytm_percent": 14.986177005694291,
+      "features": {
+        "years_to_maturity": 2.869267624914442,
+        "coupon_percent": 15.1,
+        "key_rate": 14.0,
+        "log_prev_month_value": 21.03211667912612
+      }
+    },
+    {
+      "secid": "RU000A10DPS2",
+      "isin": "RU000A10DPS2",
+      "name": "Атомэнпр09",
+      "as_of": "2026-11-30",
+      "maturity_date": "2031-05-29",
+      "market_ytm_percent": 15.84,
+      "model_ytm_percent": 14.986177005694291,
+      "features": {
+        "years_to_maturity": 4.492813141683778,
+        "coupon_percent": 15.1,
+        "key_rate": 14.0,
+        "log_prev_month_value": 20.728713614124807
+      }
+    },
+    {
+      "secid": "RU000A10DS74",
+      "isin": "RU000A10DS74",
+      "name": "Сбер Sb51R",
+      "as_of": "2026-11-30",
+      "maturity_date": "2028-06-03",
+      "market_ytm_percent": 15.04,
+      "model_ytm_percent": 14.963231985970424,
+      "features": {
+        "years_to_maturity": 1.5085557837097878,
+        "coupon_percent": 14.85,
+        "key_rate": 14.0,
+        "log_prev_month_value": 22.635341848383714
+      }
+    },
+    {
+      "secid": "RU000A10DWQ2",
+      "isin": "RU000A10DWQ2",
+      "name": "ТомОб34076",
+      "as_of": "2026-11-30",
+      "maturity_date": "2030-11-26",
+      "market_ytm_percent": 16.81,
+      "model_ytm_percent": 15.177538941468308,
+      "features": {
+        "years_to_maturity": 3.9890485968514717,
+        "coupon_percent": 16.0,
+        "key_rate": 14.0,
+        "log_prev_month_value": 18.08042237055235
+      }
+    },
+    {
+      "secid": "RU000A10DWW0",
+      "isin": "RU000A10DWW0",
+      "name": "СамарОбл16",
+      "as_of": "2026-11-30",
+      "maturity_date": "2028-12-15",
+      "market_ytm_percent": 15.4,
+      "model_ytm_percent": 14.868582793703691,
+      "features": {
+        "years_to_maturity": 2.0424366872005475,
+        "coupon_percent": 15.1,
+        "key_rate": 14.0,
+        "log_prev_month_value": 15.878291479070986
+      }
+    },
+    {
+      "secid": "RU000A10DYC8",
+      "isin": "RU000A10DYC8",
+      "name": "ФПК2Р01",
+      "as_of": "2026-11-30",
+      "maturity_date": "2028-06-10",
+      "market_ytm_percent": 15.9,
+      "model_ytm_percent": 14.963231985970424,
+      "features": {
+        "years_to_maturity": 1.5277207392197125,
+        "coupon_percent": 15.4,
+        "key_rate": 14.0,
+        "log_prev_month_value": 20.636575642190426
+      }
+    },
+    {
+      "secid": "RU000A10DYG9",
+      "isin": "RU000A10DYG9",
+      "name": "Атомэнпр10",
+      "as_of": "2026-11-30",
+      "maturity_date": "2031-06-18",
+      "market_ytm_percent": 15.91,
+      "model_ytm_percent": 14.986177005694291,
+      "features": {
+        "years_to_maturity": 4.547570157426421,
+        "coupon_percent": 15.15,
+        "key_rate": 14.0,
+        "log_prev_month_value": 19.887310995917254
+      }
+    },
+    {
+      "secid": "RU000A10E739",
+      "isin": "RU000A10E739",
+      "name": "РостелP22R",
+      "as_of": "2026-11-30",
+      "maturity_date": "2028-07-23",
+      "market_ytm_percent": 15.39,
+      "model_ytm_percent": 14.963231985970424,
+      "features": {
+        "years_to_maturity": 1.6454483230663928,
+        "coupon_percent": 14.75,
+        "key_rate": 14.0,
+        "log_prev_month_value": 18.248065132904447
+      }
+    },
+    {
+      "secid": "RU000A10EBE0",
+      "isin": "RU000A10EBE0",
+      "name": "РостелP23R",
+      "as_of": "2026-11-30",
+      "maturity_date": "2028-02-08",
+      "market_ytm_percent": 15.27,
+      "model_ytm_percent": 14.922704565533895,
+      "features": {
+        "years_to_maturity": 1.1909650924024642,
+        "coupon_percent": 14.55,
+        "key_rate": 14.0,
+        "log_prev_month_value": 17.265720164852766
+      }
+    },
+    {
+      "secid": "RU000A10EF52",
+      "isin": "RU000A10EF52",
+      "name": "Сбер Sb52R",
+      "as_of": "2026-11-30",
+      "maturity_date": "2028-08-29",
+      "market_ytm_percent": 15.17,
+      "model_ytm_percent": 14.963231985970424,
+      "features": {
+        "years_to_maturity": 1.7467488021902806,
+        "coupon_percent": 14.2,
+        "key_rate": 14.0,
+        "log_prev_month_value": 22.161831476738783
+      }
+    },
+    {
+      "secid": "RU000A10EJQ7",
+      "isin": "RU000A10EJQ7",
+      "name": "Атомэнпр11",
+      "as_of": "2026-11-30",
+      "maturity_date": "2029-12-07",
+      "market_ytm_percent": 16.04,
+      "model_ytm_percent": 14.986177005694291,
+      "features": {
+        "years_to_maturity": 3.0198494182067077,
+        "coupon_percent": 14.7,
+        "key_rate": 14.0,
+        "log_prev_month_value": 20.972279596617728
+      }
+    },
+    {
+      "secid": "RU000A10EJZ8",
+      "isin": "RU000A10EJZ8",
+      "name": "ЭкоНив1Р01",
+      "as_of": "2026-11-30",
+      "maturity_date": "2029-02-28",
+      "market_ytm_percent": 29.42,
+      "model_ytm_percent": 16.38747964405051,
+      "features": {
+        "years_to_maturity": 2.2477754962354553,
+        "coupon_percent": 16.75,
+        "key_rate": 14.0,
+        "log_prev_month_value": 19.837145918540408
+      }
+    },
+    {
+      "secid": "RU000A10EMU3",
+      "isin": "RU000A10EMU3",
+      "name": "sГТЛК2P-12",
+      "as_of": "2026-11-30",
+      "maturity_date": "2030-03-02",
+      "market_ytm_percent": 19.5,
+      "model_ytm_percent": 15.503668736467583,
+      "features": {
+        "years_to_maturity": 3.252566735112936,
+        "coupon_percent": 16.25,
+        "key_rate": 14.0,
+        "log_prev_month_value": 21.297102323617853
+      }
+    },
+    {
+      "secid": "RU000A10EN60",
+      "isin": "RU000A10EN60",
+      "name": "РостелP24R",
+      "as_of": "2026-11-30",
+      "maturity_date": "2028-01-14",
+      "market_ytm_percent": 14.93,
+      "model_ytm_percent": 14.922704565533895,
+      "features": {
+        "years_to_maturity": 1.1225188227241616,
+        "coupon_percent": 13.9,
+        "key_rate": 14.0,
+        "log_prev_month_value": 17.109017006951287
+      }
+    },
+    {
+      "secid": "RU000A10ER66",
+      "isin": "RU000A10ER66",
+      "name": "ФосАгро2П6",
+      "as_of": "2026-11-30",
+      "maturity_date": "2029-04-16",
+      "market_ytm_percent": 15.54,
+      "model_ytm_percent": 14.986177005694291,
+      "features": {
+        "years_to_maturity": 2.3764544832306638,
+        "coupon_percent": 13.75,
+        "key_rate": 14.0,
+        "log_prev_month_value": 21.323299843431542
+      }
+    },
+    {
+      "secid": "RU000A10ES32",
+      "isin": "RU000A10ES32",
+      "name": "ОДК1Р01",
+      "as_of": "2026-11-30",
+      "maturity_date": "2029-03-22",
+      "market_ytm_percent": 18.44,
+      "model_ytm_percent": 16.39298356254581,
+      "features": {
+        "years_to_maturity": 2.308008213552361,
+        "coupon_percent": 17.0,
+        "key_rate": 14.0,
+        "log_prev_month_value": 20.467565437626803
+      }
+    },
+    {
+      "secid": "RU000A10ETL7",
+      "isin": "RU000A10ETL7",
+      "name": "РостелP25R",
+      "as_of": "2026-11-30",
+      "maturity_date": "2028-04-03",
+      "market_ytm_percent": 15.28,
+      "model_ytm_percent": 14.922704565533895,
+      "features": {
+        "years_to_maturity": 1.3415468856947297,
+        "coupon_percent": 13.65,
+        "key_rate": 14.0,
+        "log_prev_month_value": 18.35143308179474
+      }
+    },
+    {
+      "secid": "RU000A10ETQ6",
+      "isin": "RU000A10ETQ6",
+      "name": "ПСБ 4P-02",
+      "as_of": "2026-11-30",
+      "maturity_date": "2029-03-29",
+      "market_ytm_percent": 15.68,
+      "model_ytm_percent": 14.986177005694291,
+      "features": {
+        "years_to_maturity": 2.327173169062286,
+        "coupon_percent": 14.05,
+        "key_rate": 14.0,
+        "log_prev_month_value": 20.44983611721247
+      }
+    },
+    {
+      "secid": "RU000A10EYH5",
+      "isin": "RU000A10EYH5",
+      "name": "ЛСР БО2Р01",
+      "as_of": "2026-11-30",
+      "maturity_date": "2029-04-12",
+      "market_ytm_percent": 25.54,
+      "model_ytm_percent": 15.417682844340217,
+      "features": {
+        "years_to_maturity": 2.3655030800821355,
+        "coupon_percent": 15.65,
+        "key_rate": 14.0,
+        "log_prev_month_value": 19.760900197766713
+      }
+    },
+    {
+      "secid": "RU000A10EYV6",
+      "isin": "RU000A10EYV6",
+      "name": "ПГК3Р04",
+      "as_of": "2026-11-30",
+      "maturity_date": "2029-09-09",
+      "market_ytm_percent": 16.92,
+      "model_ytm_percent": 14.986177005694291,
+      "features": {
+        "years_to_maturity": 2.7761806981519506,
+        "coupon_percent": 15.4,
+        "key_rate": 14.0,
+        "log_prev_month_value": 21.15923562136956
+      }
+    }
+  ]
+}

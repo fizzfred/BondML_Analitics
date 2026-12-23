@@ -1,0 +1,46 @@
+name: bondml
+
+services:
+  web:
+    image: nginx:alpine
+    depends_on:
+      - catalog
+    ports:
+      - "127.0.0.1:8080:80"
+    volumes:
+      - ./deploy/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./public:/usr/share/nginx/html:ro
+
+  catalog:
+    build:
+      context: ./services
+      dockerfile: catalog/Dockerfile
+      additional_contexts:
+        api: ./public/api
+    volumes:
+      - ./public/data:/var/www/html/data:ro
+
+  market-data:
+    profiles: [jobs]
+    build:
+      context: ./services
+      dockerfile: market_data/Dockerfile
+    command: ["--bundle", "/exchange/dataset.zip", "--raw-dir", "/cache", "--data-dir", "/data"]
+    volumes:
+      - ./exchange:/exchange
+      - ./data:/data:ro
+      - market-cache:/cache
+
+  training:
+    profiles: [jobs]
+    build:
+      context: ./services
+      dockerfile: training/Dockerfile
+    command: ["--bundle", "/exchange/dataset.zip", "--output", "/output"]
+    network_mode: none
+    volumes:
+      - ./exchange:/exchange:ro
+      - ./output:/output
+
+volumes:
+  market-cache:

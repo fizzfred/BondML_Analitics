@@ -1,0 +1,2 @@
+-r services/market_data/requirements.txt
+-r services/training/requirements.txt
