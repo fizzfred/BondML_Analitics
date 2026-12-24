@@ -1,0 +1,4 @@
+[console_scripts]
+bondml = run_pipeline:main
+bondml-collect = services.market_data.cli:main
+bondml-train = services.training.cli:main

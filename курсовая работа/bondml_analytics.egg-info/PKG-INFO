@@ -1,0 +1,100 @@
+Metadata-Version: 2.4
+Name: bondml-analytics
+Version: 0.1.0
+Summary: Market data collection and bond yield modeling
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Requires-Dist: beautifulsoup4<5,>=4.12
+Requires-Dist: matplotlib<4,>=3.7
+Requires-Dist: numpy<3,>=1.24
+Requires-Dist: pandas<3,>=2.0
+Requires-Dist: requests<3,>=2.31
+Requires-Dist: scikit-learn<2,>=1.3
+Provides-Extra: report
+Requires-Dist: markdown<4,>=3.7; extra == "report"
+
+# BondML Analytics
+
+Сбор ежемесячных наблюдений по корпоративным облигациям, обучение модели доходности и просмотр результатов на сайте.
+
+## Локальный запуск через uv
+
+```bash
+uv sync --locked
+uv run bondml --months 18 --max-bonds 90
+uv run python tools/sync_public.py
+```
+
+Команда `bondml` запускает сбор и обучение. Для запуска по отдельности используйте `uv run bondml-collect` и `uv run bondml-train`. Зависимости описаны в `pyproject.toml`, разрешённые версии зафиксированы в `uv.lock`.
+
+Логи содержат время, уровень и имя модуля. Общий запуск и обучение записывают лог в `output/run.log`, отдельный сбор — в `output/raw/collect.log`. Публикация пишет в консоль. Во всех командах доступны `--log-level DEBUG` для подробной диагностики и `--log-file ПУТЬ` для записи лога в выбранный файл.
+
+## Структура
+
+| Компонент | Ответственность |
+| --- | --- |
+| `services/market_data/` | MOEX ISS и ЦБ РФ, фильтрация выпусков, месячные срезы и присоединение ставок на дату наблюдения |
+| `services/training/` | Разбиение по времени, обучение, проверка прогноза JSON и выпуск метрик, графиков и каталога |
+| `services/catalog/` | Чтение опубликованного среза облигаций через `GET /api/bonds.php` |
+| `public/js/` | Загрузка данных, сценарии поиска и расчёта, представления каталога, прогноза и метрик |
+| `src/` | Совместимость с существующими импортами Python |
+| `run_pipeline.py`, `training.ipynb` | Локальный и Colab-запуск сбора и обучения одной командой |
+
+В сервисах `domain` содержит предметные правила, `application` выполняет сценарии и определяет интерфейсы зависимостей, `infrastructure` работает с внешними системами и файлами. Точки входа собирают сценарии из конкретных адаптеров. Коллектор отвечает за наблюдения и их происхождение, обучение отвечает за модели и метрики, каталог отдаёт опубликованный срез.
+
+```mermaid
+flowchart LR
+    M["Рыночные данные"] -->|dataset.zip| T["Обучение"]
+    T -->|output/| P["Публикация"]
+    P -->|bonds.json| C["Каталог"]
+    P -->|Модель, метрики, графики| W["Сайт"]
+    C -->|HTTP JSON| W
+```
+
+Контракт между сбором и обучением — `dataset.zip` с `dataset.csv` и `manifest.json`. Манифест содержит версию схемы, категориальные признаки и сведения об источниках. Коллектор заменяет архив после полной записи, а обучение открывает его для чтения. Кэш истории сделок и ставок разделён по диапазонам дат. Публикация на сайт запускается отдельно после успешного обучения.
+
+## Запуск в Docker
+
+```bash
+docker compose up -d --build web
+```
+
+Сайт доступен по адресу [http://127.0.0.1:8080](http://127.0.0.1:8080). Он использует сохранённые результаты в `public/data/`. Nginx передаёт запрос к каталогу отдельному PHP-контейнеру. Прогноз выполняется в браузере.
+
+Чтобы собрать свежие данные и обучить модель, запустите пакетные сервисы по очереди:
+
+```bash
+docker compose run --rm --build market-data
+docker compose run --rm --build training
+uv run python tools/sync_public.py
+```
+
+При указании параметров сбора после имени сервиса передайте также пути контейнера:
+
+```bash
+docker compose run --rm market-data --bundle /exchange/dataset.zip --raw-dir /cache --data-dir /data --months 18 --max-bonds 90 --candidate-limit 240
+```
+
+Первый сервис пишет архив в `exchange/`, второй читает этот архив и пишет артефакты в `output/`. Если сбор завершится ошибкой, предыдущий архив остаётся доступен для воспроизведения. Запускать обучение на новом срезе следует после успешного сбора. При ошибке обучения `STATUS.json` содержит статус сбоя, и публикация отклоняет этот запуск. Если процесс был принудительно завершён и осталась папка `output/.run.lock`, удалите её после проверки, что обучение остановлено.
+
+## Сайт и Colab
+
+Сайт можно запустить через `php -S localhost:8000 -t public` или `uv run python -m http.server 8000 -d public`. Во втором случае браузер прочитает статический каталог.
+
+В Google Colab откройте `training.ipynb` и загрузите архив исходников один раз на среду. Соберите его из корня проекта:
+
+```bash
+zip -r BondML_Source.zip services src js tests certs requirements.txt pyproject.toml uv.lock README.md package.json run_pipeline.py -x '*/__pycache__/*' '*/.DS_Store'
+```
+
+Блокнот запускает код из архива. Результаты можно перенести командой `uv run python tools/sync_public.py --source /путь/к/BondML_Results.zip`.
+
+## Проверка
+
+```bash
+uv run python -m unittest discover -s tests -v
+npm test
+docker compose --profile jobs config --quiet
+```
+
+HTTP-тесты требуют PHP. Сравнение JavaScript с сохранёнными прогнозами scikit-learn выполняется на контрольных случаях и на всех наблюдениях при наличии `output/parity_full.json`.

@@ -1,0 +1,9 @@
+beautifulsoup4<5,>=4.12
+matplotlib<4,>=3.7
+numpy<3,>=1.24
+pandas<3,>=2.0
+requests<3,>=2.31
+scikit-learn<2,>=1.3
+
+[report]
+markdown<4,>=3.7
